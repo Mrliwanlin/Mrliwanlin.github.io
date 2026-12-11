@@ -101,6 +101,16 @@ Jiaming Jiang<sup>*</sup>,  Yuzhe Huang, Hao Liang, Pei Lin, Shengcheng Luo, Fan
 
 **the Forty-First AAAI Conference on Artificial Intelligence <span style="color: blue;">(AAAI 2027)</span>** 
 
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">RA-L</div><img src='images/TVTag.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[TVtag: VisuoTactile Marker for High-accuracy Pose Estimation for Robotic Manipulation]
+Jiaming Jiang<sup>*</sup>, Meng Wang<sup>*</sup>, Yuzhe Huang<sup>*</sup>, Xinyuan Qian, Jianhang Zhang, Chenxi Xiao<sup>†</sup>, Ziyuan Jiao<sup>†</sup>, **Wanlin Li<sup>†</sup>**
+
+**IEEE Robotics and Automation Letters <span style="color: blue;">(RA-L)</span>** 
 
 </div>
 </div>
