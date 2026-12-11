@@ -108,6 +108,7 @@ Jiaming Jiang<sup>*</sup>,  Yuzhe Huang<sup>*</sup>, Hao Liang, Pei Lin, Shengch
 <div class='paper-box-text' markdown="1">
 
 [TVtag: VisuoTactile Marker for High-accuracy Pose Estimation for Robotic Manipulation](https://mrliwanlin.github.io/)
+
 Jiaming Jiang<sup>*</sup>, Meng Wang<sup>*</sup>, Yuzhe Huang<sup>*</sup>, Xinyuan Qian, Jianhang Zhang, Chenxi Xiao<sup>†</sup>, Ziyuan Jiao<sup>†</sup>, **Wanlin Li<sup>†</sup>**
 
 **IEEE Robotics and Automation Letters <span style="color: blue;">(RA-L)</span>** 
