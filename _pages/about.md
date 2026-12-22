@@ -17,10 +17,10 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am currently a researcher at [Beijing Institute for General Artificial Intelligence (BIGAI)](https://www.bigai.ai/). Prior to that, I interned at the Tencent Robotics X Lab, under the guidance of [Yu Zheng](https://scholar.google.com/citations?user=oBXTTesAAAAJ&hl=en) and [Yonggen Ling](https://ygling2008.github.io/). I obtained the Ph.D degree from Queen Mary, University of London (QMUL), U.K., jointly supervised by Prof. [Kaspar Althoefer](https://www.sems.qmul.ac.uk/staff/k.althoefer) and Prof. [Akram Alomainy](http://www.eecs.qmul.ac.uk/~akram/). I obtained my BEng degree from Beijing University of Posts and Telecommunications (BUPT) and QMUL, supervised by Prof. [Khalid Z Rajab](https://www.qmul.ac.uk/eecs/people/profiles/rajabkhalid.html).<br>
+I am currently a research scientist at [Beijing Institute for General Artificial Intelligence (BIGAI)](https://www.bigai.ai/). Prior to that, I interned at the Tencent Robotics X Lab, under the guidance of [Yu Zheng](https://scholar.google.com/citations?user=oBXTTesAAAAJ&hl=en) and [Yonggen Ling](https://ygling2008.github.io/). I obtained the Ph.D degree from Queen Mary, University of London (QMUL), U.K., jointly supervised by Prof. [Kaspar Althoefer](https://www.sems.qmul.ac.uk/staff/k.althoefer) and Prof. [Akram Alomainy](http://www.eecs.qmul.ac.uk/~akram/). I obtained my BEng degree from Beijing University of Posts and Telecommunications (BUPT) and QMUL, supervised by Prof. [Khalid Z Rajab](https://www.qmul.ac.uk/eecs/people/profiles/rajabkhalid.html).<br>
 <br>
 
-My research interests mainly focus on tactile robotics. I have published papers in top-tier robotic international journals and conferences such as NMI, T-RO, T-Mech, RA-L, IEEE Sensors Journal, RSS, ICLR, ICRA, IROS, RoboSoft.<br>
+My research interests mainly focus on tactile robotics. I have published papers in top-tier robotic international journals and conferences such as NMI, T-RO, T-Mech, RA-L, IEEE Sensors Journal, RSS, ICLR, ICRA, IROS, AAAI, RoboSoft.<br>
 <br>
 
 
