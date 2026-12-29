@@ -92,6 +92,20 @@ Pei Lin<sup>*</sup>, Yuzhe Huang<sup>*</sup>, **Wanlin Li<sup>*</sup>**, Jianpen
 </div>
 </div>
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IROS 2025</div><img src='images/IROS2025.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[SuperMag: Vision-based Tactile Data Guided High-resolution Tactile
+Shape Reconstruction for Magnetic Tactile Sensors](https://arxiv.org/abs/2507.20002)
+
+Peiyao Hou<sup>*</sup>, Danning Sun<sup>*</sup>, Meng Wang, Yuzhe Huang, Zeyu Zhang, Hangxin Liu, **Wanlin Li<sup>†</sup>**, Ziyuan Jiao<sup>†</sup>
+
+**2025 IEEE/RSJ International Conference on Intelligent Robots and Systems <span style="color: blue;">(IROS 2025)</span>**
+
+
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='images/CAAT-AAAI.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
